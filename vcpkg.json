@@ -1,0 +1,18 @@
+{
+  "name": "ab-cpp-project",
+  "version-string": "0.1.0",
+  "description": "Cross-platform C++ starter template with backend hooks.",
+  "dependencies": [
+    "sdl2",
+    "sdl2-image",
+    "sdl2-ttf",
+    {
+      "name": "directxmath",
+      "platform": "windows"
+    },
+    {
+      "name": "x11",
+      "platform": "linux"
+    }
+  ]
+}

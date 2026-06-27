@@ -1,0 +1,9 @@
+#pragma once
+
+#cmakedefine01 AB_ENABLE_CUDA
+#cmakedefine01 AB_ENABLE_METAL
+#cmakedefine01 AB_HAVE_CUDA
+#cmakedefine01 AB_HAVE_METAL
+#cmakedefine01 AB_PLATFORM_APPLE
+#cmakedefine01 AB_PLATFORM_LINUX
+#cmakedefine01 AB_PLATFORM_WINDOWS
